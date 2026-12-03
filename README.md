@@ -16,15 +16,14 @@
 <div align="center">
 
 ### 🟢 OPEN TO WORK · remote / full-time / internship
-**Data · ML · Software Engineering** (TODO: edit to the roles you want)
+**Data · ML · Software Engineering**
 
 ![Python](https://img.shields.io/badge/Python-1f6feb?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2ea043?style=for-the-badge&logo=mysql&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
-[![Hire Me](https://img.shields.io/badge/HIRE_ME-2ea043?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TODO@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TODO)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akif-ahmed-shariff)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://TODO.vercel.app)
 [![Resume](https://img.shields.io/badge/RESUME-f78166?style=for-the-badge&logo=googledocs&logoColor=white)](https://TODO-link-to-resume)
 
